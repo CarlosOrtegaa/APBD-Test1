@@ -1,0 +1,6 @@
+@MovieRentalApi1_HostAddress = http://localhost:5212
+
+GET {{MovieRentalApi1_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
